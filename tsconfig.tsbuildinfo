@@ -1,0 +1,1 @@
+{"root":["./src/web/main.tsx","./cli/database.ts","./cli/generate.ts","./cli/index.ts","./cli/template.ts","./cli/validate.ts","./generate/core.ts","./generate/types.ts","./validate/index.ts","./ai/llm.ts","./ai/simulator.ts","./data/processor.ts","./rules/validator.ts","./knowledge/base.ts"],"errors":true,"version":"5.9.3"}

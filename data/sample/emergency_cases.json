@@ -1,0 +1,66 @@
+[
+  {
+    "patientId": "EM001",
+    "patientName": "郑小雨",
+    "age": 12,
+    "gender": "女",
+    "department": "急诊科",
+    "chiefComplaint": "发热伴皮疹1天",
+    "historyOfPresentIllness": "患者1天前出现发热，体温最高39.2°C，伴有全身弥漫性红色斑丘疹，瘙痒明显，曾在社区卫生院就诊，给予退热药物后效果不佳。",
+    "pastHistory": "既往体健；青霉素过敏史（皮疹）。",
+    "physicalExam": {
+      "体温": 39.5,
+      "心率": 110,
+      "呼吸": 24,
+      "收缩压": 100,
+      "舒张压": 65,
+      "血氧": 98,
+      "体征": "全身可见红色丘疹、风团，咽部充血，双肺呼吸音清"
+    },
+    "checkResults": {
+      "白细胞计数": 11.2,
+      "中性粒细胞百分比": 65.5,
+      "淋巴细胞百分比": 28.3,
+      "C反应蛋白": 28,
+      "血清肌酐": 42,
+      "尿素氮": 3.8,
+      "ALT": 28,
+      "AST": 24
+    },
+    "diagnosis": "急性荨麻疹；上呼吸道感染",
+    "admissionDate": "2026-03-23",
+    "emergencySeverity": "中度"
+  },
+  {
+    "patientId": "EM002",
+    "patientName": "黄永康",
+    "age": 68,
+    "gender": "男",
+    "department": "急诊科",
+    "chiefComplaint": "胸痛伴大汗1小时",
+    "historyOfPresentIllness": "患者1小时前突发胸骨后压榨性疼痛，向左肩及左臂放射，伴大汗、濒死感，含服硝酸甘油无缓解。",
+    "pastHistory": "冠心病病史5年；高血压病史12年。",
+    "physicalExam": {
+      "体温": 36.6,
+      "心率": 102,
+      "呼吸": 20,
+      "收缩压": 145,
+      "舒张压": 90,
+      "血氧": 95,
+      "体征": "急性病容，大汗淋漓，双肺呼吸音清"
+    },
+    "checkResults": {
+      "肌钙蛋白I": 2.85,
+      "CK-MB": 48,
+      "NT-proBNP": 2100,
+      "肌酐": 92,
+      "尿酸": 465,
+      "血糖": 7.2,
+      "总胆固醇": 5.8
+    },
+    "diagnosis": "急性前壁心肌梗死；冠心病；高血压3级",
+    "admissionDate": "2026-03-23",
+    "emergencySeverity": "重度",
+    "treatment": "急诊PCI术"
+  }
+]

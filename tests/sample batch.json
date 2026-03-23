@@ -1,0 +1,45 @@
+[
+  {
+    "patientId": "PAT001",
+    "patientName": "张三",
+    "age": 45,
+    "gender": "男",
+    "chiefComplaint": "持续性头痛伴头晕3天",
+    "historyOfPresentIllness": "患者3天前无明显诱因出现头痛，呈搏动性，伴有头晕，无呕吐",
+    "checkResults": {
+      "收缩压": 150,
+      "舒张压": 95,
+      "心率": 78,
+      "血氧": 98
+    }
+  },
+  {
+    "patientId": "PAT002",
+    "patientName": "李四",
+    "age": 32,
+    "gender": "女",
+    "chiefComplaint": "发热咳嗽2天",
+    "historyOfPresentIllness": "2天前受凉后出现发热，体温约38.5度，伴咳嗽，咳少量白痰",
+    "checkResults": {
+      "体温": 38.5,
+      "心率": 88,
+      "血氧": 96,
+      "alt": 45,
+      "ast": 38
+    }
+  },
+  {
+    "patientId": "PAT003",
+    "patientName": "王五",
+    "age": 58,
+    "gender": "男",
+    "chiefComplaint": "上腹痛伴恶心1天",
+    "historyOfPresentIllness": "1天前出现上腹痛，呈持续性，伴恶心，无呕吐",
+    "checkResults": {
+      "体温": 37.2,
+      "心率": 82,
+      "血压": "130/85",
+      "血糖": 7.8
+    }
+  }
+]

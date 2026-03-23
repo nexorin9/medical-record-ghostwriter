@@ -1,0 +1,24 @@
+{
+  "recordType": "病程记录",
+  "recordId": "REC001",
+  "recordDateTime": "2026-03-24T10:00:00Z",
+  "patientInfo": {
+    "patientId": "P001",
+    "name": "张三",
+    "gender": "男",
+    "age": 45,
+    "birthDate": "1981-01-01",
+    "allergyHistory": "无明显药物过敏史"
+  },
+  "chiefComplaint": "反复上腹痛1周",
+  "historyOfPresentIllness": "患者1周前无明显诱因出现上腹痛，呈隐痛，餐后加重，伴反酸、嗳气，无恶心、呕吐，自服奥美拉唑后症状稍缓解",
+  "symptomChanges": "第1-3天: 上腹痛，餐后加重；第4-7天: 症状稍缓解",
+  "treatmentPlan": "给予奥美拉唑抑酸治疗，嘱饮食规律",
+  "prescriptions": [
+    {
+      "drug": "奥美拉唑",
+      "dosage": "20mg 每日一次"
+    }
+  ],
+  "diagnosis": "慢性胃炎"
+}

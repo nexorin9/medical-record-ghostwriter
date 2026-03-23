@@ -1,0 +1,73 @@
+{
+  "description": "药物指南知识库 - 包含药物相互作用、禁忌症等信息",
+  "version": "1.0.0",
+  "last_updated": "2026-03-24",
+  "medications": [
+    {
+      "id": "MED001",
+      "name": "阿莫西林",
+      "aliases": ["氨苄西林", "阿莫西林胶囊"],
+      "category": "抗生素",
+      "indications": ["细菌感染", "呼吸道感染", "尿路感染"],
+      "contraindications": ["青霉素过敏", "严重肝功能不全"],
+      "interactions": ["丙磺舒", "甲氨蝶呤", "别嘌醇"],
+      "commonDosage": "500mg 每8小时一次",
+      "notes": "用药前需进行皮试"
+    },
+    {
+      "id": "MED002",
+      "name": "对乙酰氨基酚",
+      "aliases": ["扑热息痛", "泰诺"],
+      "category": "解热镇痛药",
+      "indications": ["发热", "轻中度疼痛", "感冒症状"],
+      "contraindications": ["严重肝功能不全", "酒精中毒"],
+      "interactions": ["华法林", "卡马西平", "苯妥英钠"],
+      "commonDosage": "500mg 每4-6小时一次，每日不超过4g",
+      "notes": "长期大量使用可能导致肝损伤"
+    },
+    {
+      "id": "MED003",
+      "name": "阿司匹林",
+      "aliases": ["乙酰水杨酸"],
+      "category": "解热镇痛抗炎药",
+      "indications": ["发热", "疼痛", "抗血小板聚集"],
+      "contraindications": ["消化道溃疡", "哮喘", "出血倾向"],
+      "interactions": ["华法林", "甲氨蝶呤", "降糖药"],
+      "commonDosage": "75-100mg 每日一次（抗血小板）",
+      "notes": "儿童慎用，Reye综合征风险"
+    },
+    {
+      "id": "MED004",
+      "name": "硝苯地平",
+      "aliases": ["心痛定"],
+      "category": "钙通道阻滞剂",
+      "indications": ["高血压", "心绞痛"],
+      "contraindications": ["心源性休克", "严重主动脉狭窄"],
+      "interactions": ["西地那非", "葡萄柚汁", "β受体阻滞剂"],
+      "commonDosage": "10mg 每日2-3次",
+      "notes": "可引起反射性心率加快"
+    },
+    {
+      "id": "MED005",
+      "name": "二甲双胍",
+      "aliases": [],
+      "category": "口服降糖药",
+      "indications": ["2型糖尿病"],
+      "contraindications": ["严重肾功能不全", "酸中毒", "缺氧状态"],
+      "interactions": ["造影剂", "糖皮质激素", "噻嗪类利尿剂"],
+      "commonDosage": "500-1000mg 每日2-3次",
+      "notes": "可能引起胃肠道不适"
+    },
+    {
+      "id": "MED006",
+      "name": "奥美拉唑",
+      "aliases": ["洛赛克"],
+      "category": "质子泵抑制剂",
+      "indications": ["胃溃疡", "反流性食管炎", "幽门螺杆菌根除"],
+      "contraindications": ["奥美拉唑过敏"],
+      "interactions": ["氯吡格雷", "地西泮", "苯妥英钠"],
+      "commonDosage": "20mg 每日一次",
+      "notes": "长期使用可能影响镁吸收"
+    }
+  ]
+}
